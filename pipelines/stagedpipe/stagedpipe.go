@@ -75,6 +75,7 @@ Note: This package supports OTEL spans and will record information into OTEL spa
 package stagedpipe
 
 import (
+	"encoding/json/v2"
 	"fmt"
 	"log"
 	"reflect"
@@ -99,8 +100,6 @@ import (
 	"github.com/gostdlib/base/context"
 	"github.com/gostdlib/base/errors"
 	"github.com/gostdlib/base/telemetry/otel/trace/span"
-
-	"github.com/go-json-experiment/json"
 )
 
 const (
